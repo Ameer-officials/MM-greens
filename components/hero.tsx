@@ -5,8 +5,8 @@ import { WHATSAPP_MESSAGES, whatsappLink } from '@/lib/site'
 export function Hero() {
   return (
     <section id="top" className="relative overflow-hidden">
-      <div className="mx-auto grid max-w-[1400px] items-center gap-14 px-4 pb-16 pt-10 sm:px-6 sm:pb-20 sm:pt-14 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12 lg:px-10 lg:pb-24 lg:pt-16">
-        <div className="relative z-10 max-w-[680px]">
+      <div className="mx-auto grid max-w-[1400px] items-center gap-x-12 gap-y-7 px-4 pb-16 pt-5 sm:px-6 sm:pb-20 sm:pt-14 lg:grid-cols-[1.05fr_0.95fr] lg:gap-y-0 lg:px-10 lg:pb-24 lg:pt-16">
+        <div className="relative z-10 max-w-[680px] lg:col-start-1 lg:row-start-1">
           <p className="inline-flex items-center gap-2 rounded-full border border-leaf/20 bg-mint px-3.5 py-1.5 text-xs font-bold uppercase tracking-[0.16em] text-forest">
             <span className="size-1.5 rounded-full bg-leaf" aria-hidden="true" />
             Grown in Ujwal Nagar, Belagavi
@@ -26,70 +26,14 @@ export function Hero() {
             in Belagavi and packed fresh for your table. Pick your greens, choose
             a pack, and order straight on WhatsApp.
           </p>
-
-          <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
-            <a
-              href="#greens"
-              className="inline-flex h-14 items-center justify-center gap-2 rounded-full bg-forest px-7 text-sm font-bold text-milk transition-colors hover:bg-leaf sm:text-base"
-            >
-              Build your box
-              <ArrowDown className="size-4" aria-hidden="true" />
-            </a>
-            <a
-              href={whatsappLink(WHATSAPP_MESSAGES.order)}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex h-14 items-center justify-center gap-2 rounded-full border border-forest/15 bg-card px-6 text-sm font-bold text-forest transition-colors hover:border-leaf hover:bg-mint sm:text-base"
-            >
-              <MessageCircle className="size-5" aria-hidden="true" />
-              Order on WhatsApp
-            </a>
-          </div>
-
-          <a
-            href="/cafe"
-            className="mt-6 inline-flex items-center gap-2 rounded-full border border-forest/15 bg-card py-2 pl-3 pr-4 text-sm font-bold text-forest transition-colors hover:border-leaf hover:bg-mint"
-          >
-            <span className="flex size-7 shrink-0 items-center justify-center rounded-full bg-sun text-forest">
-              <UtensilsCrossed className="size-4" aria-hidden="true" />
-            </span>
-            Café, restaurant or shop? Get up to 20% off with bulk orders
-          </a>
-
-          <dl className="mt-10 grid max-w-lg grid-cols-3 gap-4 border-t border-forest/10 pt-6 sm:gap-5">
-            <div>
-              <dt className="text-xs font-semibold uppercase tracking-[0.12em] text-muted-foreground">
-                Every variety
-              </dt>
-              <dd className="mt-1.5 font-display text-base font-bold leading-tight tracking-[-0.01em] text-forest sm:text-lg">
-                100% organic seeds
-              </dd>
-            </div>
-            <div>
-              <dt className="text-xs font-semibold uppercase tracking-[0.12em] text-muted-foreground">
-                All one price
-              </dt>
-              <dd className="mt-1.5 font-display text-base font-bold leading-tight tracking-[-0.01em] text-forest sm:text-lg">
-                10 varieties
-              </dd>
-            </div>
-            <div>
-              <dt className="text-xs font-semibold uppercase tracking-[0.12em] text-muted-foreground">
-                Packs from
-              </dt>
-              <dd className="mt-1.5 font-display text-base font-bold leading-tight tracking-[-0.01em] text-forest sm:text-lg">
-                ₹159
-              </dd>
-            </div>
-          </dl>
         </div>
 
-        <div className="relative mx-auto w-full max-w-[540px] lg:mr-0 lg:max-w-none">
+        <div className="relative mx-auto w-full max-w-[540px] lg:col-start-2 lg:row-span-3 lg:row-start-1 lg:mr-0 lg:max-w-none lg:self-center">
           <div
             aria-hidden="true"
             className="absolute -right-5 -top-6 size-44 rounded-full bg-sun sm:size-60 lg:-right-8 lg:-top-9 lg:size-64"
           />
-          <div className="relative aspect-[4/5] overflow-hidden rounded-[2.25rem] rounded-tr-[5rem] bg-mint shadow-[0_36px_80px_-40px_rgba(18,53,31,0.55)]">
+          <div className="relative aspect-[5/4] overflow-hidden rounded-[2.25rem] rounded-tr-[5rem] bg-mint shadow-[0_36px_80px_-40px_rgba(18,53,31,0.55)] sm:aspect-[4/5]">
             <Image
               src="/images/hero-tray.webp"
               alt="A tray of freshly harvested sunflower, radish and broccoli microgreens"
@@ -117,6 +61,64 @@ export function Hero() {
             </p>
           </div>
         </div>
+
+        <div className="relative z-10 max-w-[680px] lg:col-start-1 lg:row-start-2 lg:mt-8">
+          <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
+            <a
+              href="#greens"
+              className="inline-flex h-14 items-center justify-center gap-2 rounded-full bg-forest px-7 text-sm font-bold text-milk transition-colors hover:bg-leaf sm:text-base"
+            >
+              Build your box
+              <ArrowDown className="size-4" aria-hidden="true" />
+            </a>
+            <a
+              href={whatsappLink(WHATSAPP_MESSAGES.order)}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex h-14 items-center justify-center gap-2 rounded-full border border-forest/15 bg-card px-6 text-sm font-bold text-forest transition-colors hover:border-leaf hover:bg-mint sm:text-base"
+            >
+              <MessageCircle className="size-5" aria-hidden="true" />
+              Order on WhatsApp
+            </a>
+          </div>
+
+          <a
+            href="/cafe"
+            className="mt-6 inline-flex items-center gap-2 rounded-full border border-forest/15 bg-card py-2 pl-3 pr-4 text-sm font-bold text-forest transition-colors hover:border-leaf hover:bg-mint"
+          >
+            <span className="flex size-7 shrink-0 items-center justify-center rounded-full bg-sun text-forest">
+              <UtensilsCrossed className="size-4" aria-hidden="true" />
+            </span>
+            Café, restaurant or shop? Get up to 20% off with bulk orders
+          </a>
+        </div>
+
+        <dl className="relative z-10 grid max-w-lg grid-cols-3 gap-4 border-t border-forest/10 pt-6 sm:gap-5 lg:col-start-1 lg:row-start-3 lg:mt-10">
+          <div>
+            <dt className="text-xs font-semibold uppercase tracking-[0.12em] text-muted-foreground">
+              Every variety
+            </dt>
+            <dd className="mt-1.5 font-display text-base font-bold leading-tight tracking-[-0.01em] text-forest sm:text-lg">
+              100% organic seeds
+            </dd>
+          </div>
+          <div>
+            <dt className="text-xs font-semibold uppercase tracking-[0.12em] text-muted-foreground">
+              All one price
+            </dt>
+            <dd className="mt-1.5 font-display text-base font-bold leading-tight tracking-[-0.01em] text-forest sm:text-lg">
+              10 varieties
+            </dd>
+          </div>
+          <div>
+            <dt className="text-xs font-semibold uppercase tracking-[0.12em] text-muted-foreground">
+              Packs from
+            </dt>
+            <dd className="mt-1.5 font-display text-base font-bold leading-tight tracking-[-0.01em] text-forest sm:text-lg">
+              ₹159
+            </dd>
+          </div>
+        </dl>
       </div>
     </section>
   )
