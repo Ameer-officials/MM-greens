@@ -25,6 +25,8 @@ export const WHATSAPP_MESSAGES = {
     "Hi MM Greens! I'd like to order some microgreens. Could you help me pick?",
   question:
     "Hi MM Greens! I have a question about your microgreens.",
+  partner:
+    "Hi MM Greens! I'd like to feature my business as a local partner on your website. Could you share the details?",
   bulk:
     "Hi MM Greens! I'm interested in bulk / café supply of microgreens for my kitchen or business. Could you share your bulk discounts and weekly delivery details?",
   recurring:
