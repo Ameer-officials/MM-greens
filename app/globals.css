@@ -1,0 +1,157 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@theme inline {
+  --font-sans: var(--font-dm-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --color-forest: var(--forest);
+  --color-forest-deep: var(--forest-deep);
+  --color-leaf: var(--leaf);
+  --color-sun: var(--sun);
+  --color-milk: var(--milk);
+  --color-mint: var(--mint);
+
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+  color-scheme: light;
+
+  /* Brand palette: forest, leaf, sun, milk, mint */
+  --forest: #12351f;
+  --forest-deep: #0c2617;
+  --leaf: #2f6f2e;
+  --sun: #f2c64b;
+  --milk: #f6f9ef;
+  --mint: #e8f0dc;
+
+  --background: var(--milk);
+  --foreground: var(--forest);
+  --card: #ffffff;
+  --card-foreground: var(--forest);
+  --popover: #ffffff;
+  --popover-foreground: var(--forest);
+  --primary: var(--forest);
+  --primary-foreground: #fcfdf8;
+  --secondary: var(--mint);
+  --secondary-foreground: var(--forest);
+  --muted: var(--mint);
+  --muted-foreground: #52684f;
+  --accent: var(--sun);
+  --accent-foreground: var(--forest);
+  --destructive: #b4453c;
+  --border: #dce6cf;
+  --input: #dce6cf;
+  --ring: var(--leaf);
+  --chart-1: #2f6f2e;
+  --chart-2: #f2c64b;
+  --chart-3: #12351f;
+  --chart-4: #7faf3c;
+  --chart-5: #dce6cf;
+  --sidebar: var(--mint);
+  --sidebar-foreground: var(--forest);
+  --sidebar-primary: var(--forest);
+  --sidebar-primary-foreground: #fcfdf8;
+  --sidebar-accent: var(--sun);
+  --sidebar-accent-foreground: var(--forest);
+  --sidebar-border: var(--border);
+  --sidebar-ring: var(--ring);
+  --radius: 0.875rem;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background font-sans text-foreground antialiased;
+  }
+
+  ::selection {
+    background-color: var(--sun);
+    color: var(--forest);
+  }
+
+  :where(a, button, summary):focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 3px;
+  }
+
+  button,
+  summary {
+    cursor: pointer;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.order-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(246 249 239 / 0.28) transparent;
+}
+
+.order-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.order-scroll::-webkit-scrollbar-thumb {
+  background: rgb(246 249 239 / 0.28);
+  border-radius: 999px;
+}
