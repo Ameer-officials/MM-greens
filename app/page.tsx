@@ -2,6 +2,7 @@ import { Faq } from '@/components/faq'
 import { FinalCta } from '@/components/final-cta'
 import { GreensMenu } from '@/components/greens-menu'
 import { Hero } from '@/components/hero'
+import { Partners } from '@/components/partners'
 import { Pricing } from '@/components/pricing'
 import { SiteFooter } from '@/components/site-footer'
 import { SiteHeader } from '@/components/site-header'
@@ -92,6 +93,7 @@ export default function HomePage() {
         <GreensMenu />
         <Pricing />
         <Story />
+        <Partners />
         <Faq />
         <FinalCta />
       </main>
